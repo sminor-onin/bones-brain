@@ -1,0 +1,1 @@
+[main/sessions/main/8b57de4f-1e46-4ff1-9442-9667fdb4b92d#L19] Assistant: I have reviewed the skills in the Workshop collection and made the following changes to prune redundant instructions that only restate normal agent capabilities: * **`gog-bulk-email/SKILL.md`**: Removed references to using the `write` tool for file creation and running

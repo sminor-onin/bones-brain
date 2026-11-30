@@ -1,0 +1,19 @@
+# Ignore OpenClaw internal state and secrets
+.openclaw/
+.clawhub/
+secrets/
+openclaw-workspace-state*
+
+# Node modules
+node_modules/
+package-lock.json
+package.json
+
+# You have a lot of random scripts/files in here; if you want to track them, 
+# you can comment these out or track them explicitly.
+# *.txt
+# *.js
+# *.py
+# *.html
+# *.png
+# *.json
